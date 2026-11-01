@@ -31,4 +31,4 @@ Publication is an explicit maintainer operation using existing authorized access
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/docs/wiki/wiki-publication.md) · revision `53b34f469d97fc7424c83f6ff45b828c5d0ecace`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/docs/wiki/wiki-publication.md) · revision `1bc43bd1fa5a99c81a1def394018345dff423b4b`.

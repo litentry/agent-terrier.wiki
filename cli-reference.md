@@ -28,14 +28,18 @@ Agent Terrier local development tools
 | --broker-port | no |  |  |
 | --runtime-image | no |  |  |
 | --docker-socket | no |  |  |
+| --model-dir | no |  | Own a local model runner using predownloaded models |
+| --model-binary | no |  | Installed Ollama executable; requires --model-dir |
 
 ## terrier test
 
 | Argument | Required | Choices | Description |
 | --- | --- | --- | --- |
 | -h, --help | no |  | show this help message and exit |
-| lane | yes | source, core, focused, qualification |  |
-| --component | no | protocol, runtime, broker, signer, relay, bundler, daemon, storage, cli, ui, dsh, managed |  |
+| lane | yes | source, core, focused, affected, qualification |  |
+| --component | no | protocol, runtime, broker, signer, relay, bundler, daemon, storage, cli, ui, display, dsh, managed |  |
+| --changed-file | no |  | Changed repository-relative path; include old and new paths for renames |
+| --changed-files-json | no |  | JSON array of changed repository-relative paths |
 | --online | no |  | Explicitly fetch Cargo dependencies before Rust tests |
 | --report | no |  | New JSON report path outside the checkout |
 | --plan | no |  | Print selection without running tools |
@@ -79,6 +83,8 @@ Agent Terrier local development tools
 | --broker-port | no |  | Broker port for the first service startup |
 | --runtime-image | no |  | Enable the managed runtime with a reviewed preloaded local image |
 | --docker-socket | no |  | Explicit local Docker Unix socket; required with --runtime-image |
+| --model-dir | no |  | Own a local model runner using predownloaded models |
+| --model-binary | no |  | Installed Ollama executable; requires --model-dir |
 
 ## terrier cred
 
@@ -164,4 +170,4 @@ Agent Terrier local development tools
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/docs/wiki/cli-reference.md) · revision `53b34f469d97fc7424c83f6ff45b828c5d0ecace`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/docs/wiki/cli-reference.md) · revision `1bc43bd1fa5a99c81a1def394018345dff423b4b`.

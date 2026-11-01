@@ -11,7 +11,7 @@ Run locally from the repository root:
 ./terrier contracts test
 ```
 
-Setup downloads the exact public dependency revision and verifies its archive checksum from [foundry.lock](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/crates/agentkeys-chain/foundry.lock). It does not require an account, repository credentials, a submodule command or an operator script. The Solidity compiler version is pinned in [foundry.toml](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/crates/agentkeys-chain/foundry.toml).
+Setup downloads the exact public dependency revision and verifies its archive checksum from [foundry.lock](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/crates/agentkeys-chain/foundry.lock). It does not require an account, repository credentials, a submodule command or an operator script. The Solidity compiler version is pinned in [foundry.toml](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/crates/agentkeys-chain/foundry.toml).
 
 After an initial successful build, run locally from the repository root to require cached dependencies and compiler:
 
@@ -41,4 +41,4 @@ The commands do not load deployment settings or wallet credentials from the shel
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/docs/wiki/contract-development.md) · revision `53b34f469d97fc7424c83f6ff45b828c5d0ecace`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/docs/wiki/contract-development.md) · revision `1bc43bd1fa5a99c81a1def394018345dff423b4b`.

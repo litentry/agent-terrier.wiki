@@ -2,7 +2,7 @@
 
 ## Prepare
 
-Use the [local services](https://github.com/litentry/agent-terrier/wiki/local-services) guide to deploy the development contracts, configure a preloaded [agent image](https://github.com/litentry/agent-terrier/wiki/local-agent-image), register an owner and log in. The supervisor must report healthy services and an explicitly configured Docker runtime. Start and qualify the [local models](https://github.com/litentry/agent-terrier/wiki/local-models) separately before expecting inference.
+Use the [local services](https://github.com/litentry/agent-terrier/wiki/local-services) guide to deploy the development contracts, configure a preloaded [agent image](https://github.com/litentry/agent-terrier/wiki/local-agent-image), register an owner and log in. The supervisor must report healthy services and an explicitly configured Docker runtime. Prepare the [local models](https://github.com/litentry/agent-terrier/wiki/local-models), select `--model-dir` when starting services, and run `terrier models probe` before expecting inference.
 
 The wrapper resolves the existing local owner and current deployment, then passes only protected file paths and local service coordinates to the native CLI. It does not place the session bearer or signing keys in arguments or environment values. The existing session validator checks the development marker, broker, owner, request key and expiry. The native client also checks the bearer identity and requires a local development profile and loopback HTTP service. HTTP proxies and redirects cannot redirect these requests.
 
@@ -43,7 +43,7 @@ jq -n --arg text "${AGENT_TERRIER_CHAT_TEXT:?Set the message text}" '{text:$text
     --path /v1/chat --json-stdin
 ```
 
-The existing bridge also exposes jobs, context files/application and agent restart. The broker owns the [route allowlist](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/crates/agentkeys-broker-server/src/handlers/bridge_proxy.rs); the [runtime bridge](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/packages/agentkeys-dsh/src/bridge.ts) owns each inner request/response. Supply a JSON object with `--json-stdin` for a POST body. GET requests have no body. This command supports JSON responses; streaming through the broker bridge remains unsupported. The model capability probe separately tests streaming.
+The existing bridge also exposes jobs, context files/application and agent restart. The broker owns the [route allowlist](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/crates/agentkeys-broker-server/src/handlers/bridge_proxy.rs); the [runtime bridge](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/packages/agentkeys-dsh/src/bridge.ts) owns each inner request/response. Supply a JSON object with `--json-stdin` for a POST body. GET requests have no body. This command supports JSON responses; streaming through the broker bridge remains unsupported. The model capability probe separately tests streaming.
 
 Successful output wraps the route's JSON in `response` alongside `development_only`, `action` and `device_key_hash`. Non-success HTTP status, malformed/oversized JSON and transport failures exit nonzero; backend error bodies are not printed. Request and response bodies are limited to 1 MiB. `--timeout-seconds` controls the native request deadline (default 200, range 1–600); the broker may impose a shorter route deadline. Health success does not prove model inference; use a real chat turn to check that separately.
 
@@ -99,4 +99,4 @@ For actual model-backed chat under external network denial, use the [managed app
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/docs/wiki/local-agents.md) · revision `53b34f469d97fc7424c83f6ff45b828c5d0ecace`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/docs/wiki/local-agents.md) · revision `1bc43bd1fa5a99c81a1def394018345dff423b4b`.

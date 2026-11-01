@@ -39,7 +39,7 @@ Controller EOF, termination signals and either child's exit stop both children, 
 
 ## Agent-loop configuration
 
-`packages/agent-terrier-runtime/start.mjs` requires `--state-dir`, `--work-dir`, `--port` and `--daemon-url`. It listens only on loopback. State and work paths must be canonical, private, owned directories without linked ancestors. Startup refuses incomplete configuration before opening the listener. The [sessions plugin](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/packages/agentkeys-dsh/README.md) owns home-directory resolution; the bridge reuses it for session transfer and management.
+`packages/agent-terrier-runtime/start.mjs` requires `--state-dir`, `--work-dir`, `--port` and `--daemon-url`. It listens only on loopback. State and work paths must be canonical, private, owned directories without linked ancestors. Startup refuses incomplete configuration before opening the listener. The [sessions plugin](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/packages/agentkeys-dsh/README.md) owns home-directory resolution; the bridge reuses it for session transfer and management.
 
 | Environment | Purpose |
 |---|---|
@@ -85,4 +85,4 @@ Recorded component evidence on macOS arm64: 123 shared plugin tests and six runt
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/docs/wiki/local-agent-image.md) · revision `53b34f469d97fc7424c83f6ff45b828c5d0ecace`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/docs/wiki/local-agent-image.md) · revision `1bc43bd1fa5a99c81a1def394018345dff423b4b`.
