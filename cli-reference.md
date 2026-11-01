@@ -26,21 +26,24 @@ Agent Terrier local development tools
 | --chain-port | no |  | Loopback RPC port; defaults to the saved profile |
 | --bin-dir | no |  |  |
 | --broker-port | no |  |  |
+| --runtime-disk-policy | no |  | Explicit JSON development disk policy; persisted with runtime configuration |
 | --runtime-image | no |  |  |
 | --docker-socket | no |  |  |
 | --model-dir | no |  | Own a local model runner using predownloaded models |
 | --model-binary | no |  | Installed Ollama executable; requires --model-dir |
+| --website | no |  | Own the prebuilt local web console |
+| --web-port | no |  | First website port; requires --website and otherwise selects a free port |
 
 ## terrier test
 
 | Argument | Required | Choices | Description |
 | --- | --- | --- | --- |
 | -h, --help | no |  | show this help message and exit |
-| lane | yes | source, core, focused, affected, qualification |  |
-| --component | no | protocol, runtime, broker, signer, relay, bundler, daemon, storage, cli, ui, display, dsh, managed |  |
+| lane | yes | source, core, focused, affected, regression, qualification |  |
+| --component | no | protocol, runtime, broker, signer, relay, bundler, daemon, storage, cli, ui, display, dsh, managed, contracts, provisioner, chain, services, agents, website |  |
 | --changed-file | no |  | Changed repository-relative path; include old and new paths for renames |
 | --changed-files-json | no |  | JSON array of changed repository-relative paths |
-| --online | no |  | Explicitly fetch Cargo dependencies before Rust tests |
+| --online | no |  | Explicitly prepare selected Rust/contract dependencies |
 | --report | no |  | New JSON report path outside the checkout |
 | --plan | no |  | Print selection without running tools |
 
@@ -81,10 +84,13 @@ Agent Terrier local development tools
 | action | yes | start, status, doctor, logs, stop |  |
 | --bin-dir | no |  | Directory containing built public service binaries |
 | --broker-port | no |  | Broker port for the first service startup |
+| --runtime-disk-policy | no |  | Explicit JSON development disk policy; persisted with runtime configuration |
 | --runtime-image | no |  | Enable the managed runtime with a reviewed preloaded local image |
 | --docker-socket | no |  | Explicit local Docker Unix socket; required with --runtime-image |
 | --model-dir | no |  | Own a local model runner using predownloaded models |
 | --model-binary | no |  | Installed Ollama executable; requires --model-dir |
+| --website | no |  | Own the prebuilt local web console |
+| --web-port | no |  | First website port; requires --website and otherwise selects a free port |
 
 ## terrier cred
 
@@ -170,4 +176,4 @@ Agent Terrier local development tools
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/docs/wiki/cli-reference.md) · revision `1bc43bd1fa5a99c81a1def394018345dff423b4b`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/b8f9da88771f6c0411f9c8350d9e6752b38f7b99/docs/wiki/cli-reference.md) · revision `b8f9da88771f6c0411f9c8350d9e6752b38f7b99`.

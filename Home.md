@@ -12,18 +12,19 @@ Use fresh development identities only. The development software signer is not pr
 
 ## Develop and verify
 
-- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/docs/arch.md)
+- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/b8f9da88771f6c0411f9c8350d9e6752b38f7b99/docs/arch.md)
 - [Generated CLI reference](https://github.com/litentry/agent-terrier/wiki/cli-reference)
-- [Contributor guide](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/CONTRIBUTING.md)
+- [Contributor guide](https://github.com/litentry/agent-terrier/blob/b8f9da88771f6c0411f9c8350d9e6752b38f7b99/CONTRIBUTING.md)
 - [Local storage and authorization checks](https://github.com/litentry/agent-terrier/wiki/local-storage)
 - [Fast and extended test lanes](https://github.com/litentry/agent-terrier/wiki/test-lanes)
 - [Docker isolation qualification](https://github.com/litentry/agent-terrier/wiki/docker-qualification)
+- [Local website configuration](https://github.com/litentry/agent-terrier/wiki/local-website)
 - [Development email outbox](https://github.com/litentry/agent-terrier/wiki/local-email)
 - [Licenses and exceptions](https://github.com/litentry/agent-terrier/wiki/licensing)
 - [Wiki source and publication](https://github.com/litentry/agent-terrier/wiki/wiki-publication)
 
-The source of every page lives in `docs/wiki` in the public repository. Edit those files through a reviewed pull request. Published pages link to the exact source revision; browser enrollment, full application tool/channel workflows, website supervision, destructive reset and independent clean-install acceptance remain open in [the release epic](https://github.com/litentry/agent-terrier/issues/1).
+The source of every page lives in `docs/wiki` in the public repository. Edit those files through a reviewed pull request. Published pages link to the exact source revision; browser enrollment, full application tool/channel workflows, auxiliary browser services, destructive reset and independent clean-install acceptance remain open in [the release epic](https://github.com/litentry/agent-terrier/issues/1).
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/1bc43bd1fa5a99c81a1def394018345dff423b4b/docs/wiki/Home.md) · revision `1bc43bd1fa5a99c81a1def394018345dff423b4b`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/b8f9da88771f6c0411f9c8350d9e6752b38f7b99/docs/wiki/Home.md) · revision `b8f9da88771f6c0411f9c8350d9e6752b38f7b99`.
