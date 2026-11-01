@@ -1,0 +1,21 @@
+{
+  "source_repository": "https://github.com/litentry/agent-terrier",
+  "source_revision": "c51706c21c31de81b8d0c775819081e8c224f3e2",
+  "pages": {
+    "Home.md": "8268e6bb0ec4c2bef39d1f7f18ecdb25c264b2518a5fec1e5774be9aeb01d6cc",
+    "contract-development.md": "007058cde6081a756f5bfce2abfce96c15f4d25878ac1562390d68df69a0beb5",
+    "docker-qualification.md": "2c54cc41a3c39a49e7b366f2d9eb294da58a078073c11a6fd446f8e00ba29ecf",
+    "licensing.md": "ac9dc3aa0bc9c9352a50e9718d5127498dd7ea33c043a3c7a284ba645466ed9b",
+    "local-agent-image.md": "37877b73955c87282fc4226bb62cfe7173d25a0317577b36699bcc555f776887",
+    "local-agents.md": "a9ff43b874d42ed10f70cc439aec57161c487cb9b6ecd9cd0d807e5ebda0308c",
+    "local-chain.md": "588aeca3bb85d97baf4b1cf993fcc4779fa0d6dc38b43deaab11f35180d2ddd3",
+    "local-email.md": "5b72d698f2ef7011bb92991632eb7624dfca21b59989bda663475a92e0bb86c2",
+    "local-manager.md": "28af30a43b8567bee1fabbc201d720fcdb0b4755ad744878e838a9e53fcfaaae",
+    "local-models.md": "0080b97603183bc4740cbb2be7c65adc760178c19ce02971563118f63abc3f14",
+    "local-owner.md": "36f437f6236f7f6beb82778a539adc7036df2a9b0d414002c6f3cd81d224ce65",
+    "local-services.md": "f9c9cbd8a23be108fb2f5283236586282cc14fa3788855879ecdb29997b560b0",
+    "local-storage.md": "8b57645b7ad1519b30d972c2ea4f739e35ef48d6f803b84bd189ba424831d434",
+    "test-lanes.md": "288c863247d3524f90198c91be3a13e7dedb51b9974d49b3ce4109268bc79118",
+    "wiki-publication.md": "b6fbcdb409e21718c92214009e63e76432af8f3d961b4fadb7ec80ed68744702"
+  }
+}
