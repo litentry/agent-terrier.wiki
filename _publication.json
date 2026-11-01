@@ -1,21 +1,22 @@
 {
   "source_repository": "https://github.com/litentry/agent-terrier",
-  "source_revision": "c51706c21c31de81b8d0c775819081e8c224f3e2",
+  "source_revision": "53b34f469d97fc7424c83f6ff45b828c5d0ecace",
   "pages": {
-    "Home.md": "8268e6bb0ec4c2bef39d1f7f18ecdb25c264b2518a5fec1e5774be9aeb01d6cc",
-    "contract-development.md": "007058cde6081a756f5bfce2abfce96c15f4d25878ac1562390d68df69a0beb5",
-    "docker-qualification.md": "2c54cc41a3c39a49e7b366f2d9eb294da58a078073c11a6fd446f8e00ba29ecf",
-    "licensing.md": "ac9dc3aa0bc9c9352a50e9718d5127498dd7ea33c043a3c7a284ba645466ed9b",
-    "local-agent-image.md": "37877b73955c87282fc4226bb62cfe7173d25a0317577b36699bcc555f776887",
-    "local-agents.md": "a9ff43b874d42ed10f70cc439aec57161c487cb9b6ecd9cd0d807e5ebda0308c",
-    "local-chain.md": "588aeca3bb85d97baf4b1cf993fcc4779fa0d6dc38b43deaab11f35180d2ddd3",
-    "local-email.md": "5b72d698f2ef7011bb92991632eb7624dfca21b59989bda663475a92e0bb86c2",
-    "local-manager.md": "28af30a43b8567bee1fabbc201d720fcdb0b4755ad744878e838a9e53fcfaaae",
-    "local-models.md": "0080b97603183bc4740cbb2be7c65adc760178c19ce02971563118f63abc3f14",
-    "local-owner.md": "36f437f6236f7f6beb82778a539adc7036df2a9b0d414002c6f3cd81d224ce65",
-    "local-services.md": "f9c9cbd8a23be108fb2f5283236586282cc14fa3788855879ecdb29997b560b0",
-    "local-storage.md": "8b57645b7ad1519b30d972c2ea4f739e35ef48d6f803b84bd189ba424831d434",
-    "test-lanes.md": "288c863247d3524f90198c91be3a13e7dedb51b9974d49b3ce4109268bc79118",
-    "wiki-publication.md": "b6fbcdb409e21718c92214009e63e76432af8f3d961b4fadb7ec80ed68744702"
+    "Home.md": "16429c8b95d95867a380452da38837eab885e2e1ace55dc8846331d1fb0e0c3f",
+    "cli-reference.md": "8b8d6e75c5d121d7fc53baf785338ed08e85624956fe06724a7add425b744050",
+    "contract-development.md": "eaa3a54aad9982ae5b865006e1051491dbc67dd5d75fb2ac8d15fa95fd4e2b4a",
+    "docker-qualification.md": "d904b0e7f686aec88ba5d35750bea9fe8605eb3ba31aab602d608f5c51efc012",
+    "licensing.md": "797565c544bbae164e9c66e208ff24795a5c6c0b0e608826595aa6ad412f7455",
+    "local-agent-image.md": "93e34d43180631b7f1148c080e1d9279f3eaf3a62d066867f655f8bb5a281262",
+    "local-agents.md": "4580b5352f7a9dab38e75d6839dcd8ea78458e458b156e81f66ee12d993fe73b",
+    "local-chain.md": "e9a0b20677f70a49da1ea09a616d298645a3d2c2a0e16ef0647a8cb018a9b4e5",
+    "local-email.md": "b3887f0f63d28f68b253f9cb18685d4b8917dad9b1b413ca55ee9dc65a5f6bd5",
+    "local-manager.md": "7ba3402562b5cd4453ff8db7cfe341db54389c997597c6ea5f4c075c5fc67c01",
+    "local-models.md": "7e57d44efeab85481a3e70a913aba8446b62e0d0cc501cd66d0d5e15b5e903d9",
+    "local-owner.md": "8b59505ba4ae322232b0a21896e43b08cb2d004bdfb6bbb375ba51d546a0c36e",
+    "local-services.md": "421ed195b1cea4f9a9d9388d94f32c4ae1687def0d2ddaeb02ab15c7939d0194",
+    "local-storage.md": "702c6dd6ef491a6880ff322740ae32586d6d04496139b0445e590fc0977b6a08",
+    "test-lanes.md": "864e5142503f790cd9717ff7e6468e39d212170416c6d646d6dec6dce1f98ed0",
+    "wiki-publication.md": "e0688c6cd05bb32cb9b60eabef378cf557c06407e5087e757a241e356be48252"
   }
 }

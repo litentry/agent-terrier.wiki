@@ -1,6 +1,6 @@
 The local model probe exercises actual chat, streaming, tool execution and embedding-backed retrieval. It uses the same HTTP transport as the model relay. It is an explicit qualification command; normal unit tests use labeled deterministic fixtures and do not download or load models.
 
-The selected recipe lives in [`presets/local-models.json`](https://github.com/litentry/agent-terrier/blob/c51706c21c31de81b8d0c775819081e8c224f3e2/presets/local-models.json), including runtime version, model names, exact digests and resource settings. `terrier models config` prints that same compiled recipe. The current recipe uses Ollama with Qwen3 for chat/tools and Nomic for embeddings. Both model listings identify Apache-2.0 licenses: [Qwen3](https://ollama.com/library/qwen3:1.7b), [Nomic](https://ollama.com/library/nomic-embed-text:v1.5). Review those model terms separately from this repository's licensing.
+The selected recipe lives in [`presets/local-models.json`](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/presets/local-models.json), including runtime version, model names, exact digests and resource settings. `terrier models config` prints that same compiled recipe. The current recipe uses Ollama with Qwen3 for chat/tools and Nomic for embeddings. Both model listings identify Apache-2.0 licenses: [Qwen3](https://ollama.com/library/qwen3:1.7b), [Nomic](https://ollama.com/library/nomic-embed-text:v1.5). Review those model terms separately from this repository's licensing.
 
 ## Prepare models
 
@@ -68,7 +68,7 @@ Use `--ollama` to select an installed executable. The qualifier refuses a differ
 
 ## Recorded evidence
 
-The [2026-10-31 report](https://github.com/litentry/agent-terrier/blob/c51706c21c31de81b8d0c775819081e8c224f3e2/e2e/fixtures/model-qualification/macos-arm64-2026-10-31.json) records macOS 15.7.4 on an Apple M3 Pro with 18 GiB physical RAM, Ollama 0.34.4, and both exact model digests. Its measured run used 1,633,595,894 model bytes (about 1.52 GiB), took 17.836 seconds to start the runner and 3.321 seconds for the probe. Within the probe: chat 1.491 seconds, streaming 0.411 seconds, tool round trip 0.765 seconds and embeddings 0.597 seconds. It received 29 stream events, executed addition returning 42, and retrieved the matching document from 768-dimensional embeddings.
+The [2026-10-31 report](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/e2e/fixtures/model-qualification/macos-arm64-2026-10-31.json) records macOS 15.7.4 on an Apple M3 Pro with 18 GiB physical RAM, Ollama 0.34.4, and both exact model digests. Its measured run used 1,633,595,894 model bytes (about 1.52 GiB), took 17.836 seconds to start the runner and 3.321 seconds for the probe. Within the probe: chat 1.491 seconds, streaming 0.411 seconds, tool round trip 0.765 seconds and embeddings 0.597 seconds. It received 29 stream events, executed addition returning 42, and retrieved the matching document from 768-dimensional embeddings.
 
 Sampled runner-process RSS peaked at 1,911,104 KiB (about 1.82 GiB). This is process RSS sampled every half second, not total unified/GPU memory or a minimum RAM requirement. Installation and model download time are excluded. These are one-machine measurements, not CI performance promises.
 
@@ -90,7 +90,7 @@ python3 scripts/tests/qualify_local_models.py --models-dir "${OLLAMA_MODELS}" --
 
 This builds the explicit relay qualification without downloading dependencies, then runs it under the same outbound network denial as the model server. It reuses the canonical capability probe and requires positive usage accounting. Fast tests separately prove absent/wrong caller credentials are rejected without reaching the model, while an authorized caller succeeds; legacy host credentials do not affect the selected upstream.
 
-The [relay qualification record](https://github.com/litentry/agent-terrier/blob/c51706c21c31de81b8d0c775819081e8c224f3e2/e2e/fixtures/model-qualification/macos-arm64-relay-2026-10-31.json) reports a 2.809-second relay probe on the same Mac/model recipe, including streamed chat, tool execution returning 42 and correct 768-dimensional embedding retrieval. The direct probe ran first, so this is a warm relay measurement, not a cold-start promise. Sampled model-runner RSS peaked at 1,965,792 KiB; relay memory is not included.
+The [relay qualification record](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/e2e/fixtures/model-qualification/macos-arm64-relay-2026-10-31.json) reports a 2.809-second relay probe on the same Mac/model recipe, including streamed chat, tool execution returning 42 and correct 768-dimensional embedding retrieval. The direct probe ran first, so this is a warm relay measurement, not a cold-start promise. Sampled model-runner RSS peaked at 1,965,792 KiB; relay memory is not included.
 
 The recall probe uses three synthetic in-memory documents. It proves inference and vector retrieval, not persistent authorized application memory. The managed application check below qualifies persisted conversation recall separately. Authorized application memory, channel conversation and complete release acceptance remain open.
 
@@ -111,10 +111,10 @@ python3 scripts/tests/qualify_local_models.py \
   --docker-socket "${AGENT_TERRIER_DOCKER_SOCKET:?Set the local Docker Unix socket}"
 ```
 
-The [2026-11-01 application report](https://github.com/litentry/agent-terrier/blob/c51706c21c31de81b8d0c775819081e8c224f3e2/e2e/fixtures/model-qualification/macos-arm64-application-2026-11-01.json) records the immutable image identity, compiler hash and exact model digests. On that Mac, runner startup took 0.250 seconds, the preliminary capability probe 3.060 seconds, and the application leg 24.456 seconds. Models and compiled dependencies were already cached; these are measured warm timings, not cold-install or CI targets. The agent container had networking disabled and the host application/model processes ran under the external-connection denial policy, with local control sockets allowed.
+The [2026-11-01 application report](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/e2e/fixtures/model-qualification/macos-arm64-application-2026-11-01.json) records the immutable image identity, compiler hash and exact model digests. On that Mac, runner startup took 0.250 seconds, the preliminary capability probe 3.060 seconds, and the application leg 24.456 seconds. Models and compiled dependencies were already cached; these are measured warm timings, not cold-install or CI targets. The agent container had networking disabled and the host application/model processes ran under the external-connection denial policy, with local control sockets allowed.
 
 This proves actual owner-to-agent chat and persisted conversation recall after runtime recreation. It does not qualify channel conversations, application tool authority, OpenViking-backed authorized memory, browser behavior or an independent clean install. The direct capability probe's addition tool and three-document vector lookup remain separate component checks. Failed lifecycle tests retain a private diagnostic directory; review it before sharing.
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/c51706c21c31de81b8d0c775819081e8c224f3e2/docs/wiki/local-models.md) · revision `c51706c21c31de81b8d0c775819081e8c224f3e2`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/docs/wiki/local-models.md) · revision `53b34f469d97fc7424c83f6ff45b828c5d0ecace`.

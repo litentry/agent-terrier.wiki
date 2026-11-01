@@ -42,4 +42,4 @@ The explicit storage lane is documented in [local storage](https://github.com/li
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/c51706c21c31de81b8d0c775819081e8c224f3e2/docs/wiki/test-lanes.md) · revision `c51706c21c31de81b8d0c775819081e8c224f3e2`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/53b34f469d97fc7424c83f6ff45b828c5d0ecace/docs/wiki/test-lanes.md) · revision `53b34f469d97fc7424c83f6ff45b828c5d0ecace`.
