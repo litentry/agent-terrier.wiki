@@ -12,10 +12,10 @@ Use fresh development identities only. The development software signer is not pr
 
 ## Develop and verify
 
-- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/arch.md)
+- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/docs/arch.md)
 - [Adapter contracts and compatibility](https://github.com/litentry/agent-terrier/wiki/adapter-contracts)
 - [Generated CLI reference](https://github.com/litentry/agent-terrier/wiki/cli-reference)
-- [Contributor guide](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/CONTRIBUTING.md)
+- [Contributor guide](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/CONTRIBUTING.md)
 - [Local storage and authorization checks](https://github.com/litentry/agent-terrier/wiki/local-storage)
 - [Publish and read channel messages](https://github.com/litentry/agent-terrier/wiki/local-channels)
 - [Fast and extended test lanes](https://github.com/litentry/agent-terrier/wiki/test-lanes)
@@ -25,8 +25,8 @@ Use fresh development identities only. The development software signer is not pr
 - [Licenses and exceptions](https://github.com/litentry/agent-terrier/wiki/licensing)
 - [Wiki source and publication](https://github.com/litentry/agent-terrier/wiki/wiki-publication)
 
-The source of every page lives in `docs/wiki` in the public repository. Edit those files through a reviewed pull request. Published pages link to the exact source revision; browser enrollment, full application tool/channel workflows, auxiliary browser services, destructive reset and independent clean-install acceptance remain open in [the release epic](https://github.com/litentry/agent-terrier/issues/1).
+The source of every page lives in `docs/wiki` in the public repository. Edit those files through a reviewed pull request. Published pages link to the exact source revision; browser enrollment, authorized application memory, auxiliary browser services, destructive reset and independent clean-install acceptance remain open in [the release epic](https://github.com/litentry/agent-terrier/issues/1).
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/wiki/Home.md) · revision `8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/docs/wiki/Home.md) · revision `b4004698d4407dc3614ac2f63df89b58ad7c6cb0`.

@@ -39,8 +39,8 @@ python3 scripts/tests/qualify_local_credential_cli.py
 
 One shared fixture qualifies both credential and channel commands against real local contracts, broker login and workers. Channel checks cover exact text round trip, cursors, owner separation, encrypted persistence, restart, input bounds, rejected sessions with unchanged storage, remote-address refusal, redirect refusal and proxy-independent access. Existing worker qualification separately checks live scope and device revocation.
 
-This command currently supports owner text publish/poll. Attachments, streaming media and complete agent tool/channel conversation acceptance remain separate work in [the release epic](https://github.com/litentry/agent-terrier/issues/1).
+This command currently supports owner text publish/poll. The [real-model qualification](https://github.com/litentry/agent-terrier/wiki/local-models#tool-and-channel-application-qualification) verifies an owner message reaching the agent and a completed reply returning through this CLI, plus tool grant/removal controls. Attachments, streaming media and complete release acceptance remain separate work in [the release epic](https://github.com/litentry/agent-terrier/issues/1).
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/wiki/local-channels.md) · revision `8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/docs/wiki/local-channels.md) · revision `b4004698d4407dc3614ac2f63df89b58ad7c6cb0`.

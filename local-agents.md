@@ -1,4 +1,4 @@
-**Status:** Protected creation and archive pass the real local-chain and Docker qualifier, including foreign-owner denial, revoked relay access and retained application data. Actual model chat and persisted conversation recall after runtime recreation also pass with external connections denied. Channel/tool-authority/browser acceptance and recovery of missing creation context remain under development.
+**Status:** Protected creation and archive pass the real local-chain and Docker qualifier, including foreign-owner denial, revoked relay access and retained application data. Actual model chat and persisted conversation recall after runtime recreation also pass with external connections denied. The expanded offline qualifier also verifies model publish tools, grant/removal denials and owner-channel replies. Authorized persistent memory, browser acceptance and recovery of missing creation context remain under development.
 
 ## Prepare
 
@@ -43,7 +43,7 @@ jq -n --arg text "${AGENT_TERRIER_CHAT_TEXT:?Set the message text}" '{text:$text
     --path /v1/chat --json-stdin
 ```
 
-The existing bridge also exposes jobs, context files/application and agent restart. The broker owns the [route allowlist](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/crates/agentkeys-broker-server/src/handlers/bridge_proxy.rs); the [runtime bridge](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/packages/agentkeys-dsh/src/bridge.ts) owns each inner request/response. Supply a JSON object with `--json-stdin` for a POST body. GET requests have no body. This command supports JSON responses; streaming through the broker bridge remains unsupported. The model capability probe separately tests streaming.
+The existing bridge also exposes jobs, context files/application and agent restart. The broker owns the [route allowlist](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/crates/agentkeys-broker-server/src/handlers/bridge_proxy.rs); the [runtime bridge](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/packages/agentkeys-dsh/src/bridge.ts) owns each inner request/response. Supply a JSON object with `--json-stdin` for a POST body. GET requests have no body. This command supports JSON responses; streaming through the broker bridge remains unsupported. The model capability probe separately tests streaming.
 
 Successful output wraps the route's JSON in `response` alongside `development_only`, `action` and `device_key_hash`. Non-success HTTP status, malformed/oversized JSON and transport failures exit nonzero; backend error bodies are not printed. Request and response bodies are limited to 1 MiB. `--timeout-seconds` controls the native request deadline (default 200, range 1–600); the broker may impose a shorter route deadline. Health success does not prove model inference; use a real chat turn to check that separately.
 
@@ -99,4 +99,4 @@ For actual model-backed chat under external network denial, use the [managed app
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/wiki/local-agents.md) · revision `8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/docs/wiki/local-agents.md) · revision `b4004698d4407dc3614ac2f63df89b58ad7c6cb0`.

@@ -11,7 +11,7 @@ Run locally from the repository root:
 ./terrier contracts test
 ```
 
-Setup downloads the exact public dependency revision and verifies its archive checksum from [foundry.lock](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/crates/agentkeys-chain/foundry.lock). It does not require an account, repository credentials, a submodule command or an operator script. The Solidity compiler version is pinned in [foundry.toml](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/crates/agentkeys-chain/foundry.toml).
+Setup downloads the exact public dependency revision and verifies its archive checksum from [foundry.lock](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/crates/agentkeys-chain/foundry.lock). It does not require an account, repository credentials, a submodule command or an operator script. The Solidity compiler version is pinned in [foundry.toml](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/crates/agentkeys-chain/foundry.toml).
 
 After an initial successful build, run locally from the repository root to require cached dependencies and compiler:
 
@@ -39,6 +39,12 @@ The checked-in Solidity files are the source of truth. Terrier prepares a genera
 
 The commands do not load deployment settings or wallet credentials from the shell, and they do not deploy contracts. Development signing and persistent local-chain startup use the separate [local chain](https://github.com/litentry/agent-terrier/wiki/local-chain) and [owner](https://github.com/litentry/agent-terrier/wiki/local-owner) commands. The [managed application qualifier](https://github.com/litentry/agent-terrier/wiki/local-models#managed-application-qualification) exercises real deployment and agent use; full release acceptance remains open.
 
+## Development registration boundary
+
+First-owner registration rejects ordinary wallet callers and accepts a contract caller. That check does not attest the caller’s account implementation or ownership of the supplied operator identity. Use a trusted local chain for development; this path is not qualified for permissionless production enrollment.
+
+Contract source version `0.5.1` cleans inherited comments without changing contract logic. The source version advances because Solidity metadata changes with source text. An existing deployment with an older version still requires an explicit migration or reset decision; it is not redeployed automatically.
+
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/wiki/contract-development.md) · revision `8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/docs/wiki/contract-development.md) · revision `b4004698d4407dc3614ac2f63df89b58ad7c6cb0`.
