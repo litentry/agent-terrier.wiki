@@ -108,4 +108,4 @@ Broker signing-key files use the same protected-file reader as development actor
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3a342af62a92a0d9b5f807b7ee469130b12f9454/docs/wiki/local-owner.md) · revision `3a342af62a92a0d9b5f807b7ee469130b12f9454`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/9d83109194487f347c2b77ba998f452d6ed0929d/docs/wiki/local-owner.md) · revision `9d83109194487f347c2b77ba998f452d6ed0929d`.

@@ -40,9 +40,10 @@ Agent Terrier local development tools
 | --- | --- | --- | --- |
 | -h, --help | no |  | show this help message and exit |
 | lane | yes | source, core, focused, affected, regression, qualification |  |
-| --component | no | protocol, runtime, broker, signer, relay, bundler, daemon, storage, cli, ui, display, dsh, managed, contracts, provisioner, chain, services, agents, website |  |
+| --component | no | protocol, runtime, broker, signer, relay, bundler, daemon, storage, cli, ui, display, dsh, managed, contracts, provisioner, chain, services, agents, website, security |  |
 | --changed-file | no |  | Changed repository-relative path; include old and new paths for renames |
 | --changed-files-json | no |  | JSON array of changed repository-relative paths |
+| --revision | no |  | Exact reviewed public commit for isolated security qualification |
 | --online | no |  | Explicitly prepare selected Rust/contract dependencies |
 | --report | no |  | New JSON report path outside the checkout |
 | --plan | no |  | Print selection without running tools |
@@ -176,4 +177,4 @@ Agent Terrier local development tools
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3a342af62a92a0d9b5f807b7ee469130b12f9454/docs/wiki/cli-reference.md) · revision `3a342af62a92a0d9b5f807b7ee469130b12f9454`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/9d83109194487f347c2b77ba998f452d6ed0929d/docs/wiki/cli-reference.md) · revision `9d83109194487f347c2b77ba998f452d6ed0929d`.
