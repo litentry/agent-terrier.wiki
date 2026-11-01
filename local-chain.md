@@ -71,4 +71,4 @@ Set `AGENT_TERRIER_CLI` when using a different executable path. This test requir
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/b8f9da88771f6c0411f9c8350d9e6752b38f7b99/docs/wiki/local-chain.md) · revision `b8f9da88771f6c0411f9c8350d9e6752b38f7b99`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/3a342af62a92a0d9b5f807b7ee469130b12f9454/docs/wiki/local-chain.md) · revision `3a342af62a92a0d9b5f807b7ee469130b12f9454`.

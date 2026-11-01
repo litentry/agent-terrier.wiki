@@ -108,6 +108,8 @@ Only structured reports are retained for seven days. They include the tested rev
 
 Cargo packages can declare `package.metadata.terrier.qualification-only-tests` for integration targets that require external local services. When affected, these targets still compile in the fast lane; the plan/report names them as compile-only and lists deferred qualification. Ordinary integration targets still execute, and unknown target declarations fail. The nightly workflow explicitly executes the managed Docker isolation/disk qualifier with its reviewed image. An ignored test is never reported as an executed pass.
 
+Selected native suites compile in one Cargo invocation, then the CLI runs only the requested package/target binaries with their original test filters and working directories. Workspace metadata and Cargo artifact records bind each executable to its package, manifest, target kind and name. Missing or ambiguous artifacts fail the lane. Qualification-only targets remain compile-only in ordinary checks. This avoids repeated dependency builds without dropping selected authorization tests or starting a browser.
+
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/b8f9da88771f6c0411f9c8350d9e6752b38f7b99/docs/wiki/test-lanes.md) · revision `b8f9da88771f6c0411f9c8350d9e6752b38f7b99`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/3a342af62a92a0d9b5f807b7ee469130b12f9454/docs/wiki/test-lanes.md) · revision `3a342af62a92a0d9b5f807b7ee469130b12f9454`.

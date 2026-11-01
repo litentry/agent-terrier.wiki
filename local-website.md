@@ -19,9 +19,9 @@ After preparing the [local service binaries](https://github.com/litentry/agent-t
 
 The website URL appears under `services.services.website.url`. An optional `--web-port` with `--website` selects the port on the first start. Otherwise a free loopback port is chosen and persisted in the existing service manifest. Later starts and restarts retain that origin because browser storage belongs to it. A changed port is refused; use separate state for another website origin. Stop the service group before enabling the website on an already-running stack. The terminal manager uses the same saved configuration.
 
-The existing service supervisor owns the website process group, private logs and isolated home. It starts the prepared Next server with the active broker origin and permits exactly the website origin on the broker and storage workers. It never builds or installs dependencies implicitly and refuses `.env*` files in the application or repository root. A port owned by another process is left untouched; partial startup cleans up only owned children. No second supervisor, backend-address resolver or Docker controller is added.
+The existing service supervisor owns the website process group, private logs and isolated home. It starts the prepared Next server with the active broker origin and permits exactly the website origin on the broker, storage workers and classifier. It never builds or installs dependencies implicitly and refuses `.env*` files in the application or repository root. A port owned by another process is left untouched; partial startup cleans up only owned children. No second supervisor, backend-address resolver or Docker controller is added.
 
-`status` and `doctor` check a bounded, uncached website health response against the current instance and selected backend. This proves website delivery and configuration, not authenticated browser readiness. Audit/classification service wiring and browser enrollment remain open. `stack stop` and `restart` include the website and preserve data. Private diagnostics are included in `services logs` and `stack logs`.
+`status` and `doctor` check a bounded, uncached website health response against the current instance and selected backend. This proves website delivery and configuration, not authenticated browser readiness. Audit service wiring and browser enrollment remain open; the local classifier is supervised and qualified separately. `stack stop` and `restart` include the website and preserve data. Private diagnostics are included in `services logs` and `stack logs`.
 
 ## Standalone website process
 
@@ -66,4 +66,4 @@ The explicit website qualifier reuses real local chain/service scenario helpers 
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/b8f9da88771f6c0411f9c8350d9e6752b38f7b99/docs/wiki/local-website.md) · revision `b8f9da88771f6c0411f9c8350d9e6752b38f7b99`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/3a342af62a92a0d9b5f807b7ee469130b12f9454/docs/wiki/local-website.md) · revision `3a342af62a92a0d9b5f807b7ee469130b12f9454`.
