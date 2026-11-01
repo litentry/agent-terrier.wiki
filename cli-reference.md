@@ -9,7 +9,7 @@ Agent Terrier local development tools
 | Argument | Required | Choices | Description |
 | --- | --- | --- | --- |
 | -h, --help | no |  | show this help message and exit |
-| subcommand | yes | manage, stack, test, models, contracts, chain, services, cred, agent, owner, device | Select a command below. |
+| subcommand | yes | manage, stack, test, models, contracts, chain, services, channel, cred, agent, owner, device | Select a command below. |
 
 ## terrier manage
 
@@ -92,6 +92,18 @@ Agent Terrier local development tools
 | --model-binary | no |  | Installed Ollama executable; requires --model-dir |
 | --website | no |  | Own the prebuilt local web console |
 | --web-port | no |  | First website port; requires --website and otherwise selects a free port |
+
+## terrier channel
+
+| Argument | Required | Choices | Description |
+| --- | --- | --- | --- |
+| -h, --help | no |  | show this help message and exit |
+| action | yes | publish, poll |  |
+| channel | yes |  |  |
+| --name | yes |  | Existing local owner name |
+| --text-stdin | no |  | Read exact UTF-8 text for publish |
+| --after | no |  | Poll after this opaque cursor |
+| --wait-seconds | no | 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25 | Bounded long poll; 0 returns immediately |
 
 ## terrier cred
 
@@ -177,4 +189,4 @@ Agent Terrier local development tools
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/9d83109194487f347c2b77ba998f452d6ed0929d/docs/wiki/cli-reference.md) · revision `9d83109194487f347c2b77ba998f452d6ed0929d`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/wiki/cli-reference.md) · revision `8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c`.

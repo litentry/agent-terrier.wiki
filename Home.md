@@ -12,11 +12,12 @@ Use fresh development identities only. The development software signer is not pr
 
 ## Develop and verify
 
-- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/9d83109194487f347c2b77ba998f452d6ed0929d/docs/arch.md)
+- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/arch.md)
 - [Adapter contracts and compatibility](https://github.com/litentry/agent-terrier/wiki/adapter-contracts)
 - [Generated CLI reference](https://github.com/litentry/agent-terrier/wiki/cli-reference)
-- [Contributor guide](https://github.com/litentry/agent-terrier/blob/9d83109194487f347c2b77ba998f452d6ed0929d/CONTRIBUTING.md)
+- [Contributor guide](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/CONTRIBUTING.md)
 - [Local storage and authorization checks](https://github.com/litentry/agent-terrier/wiki/local-storage)
+- [Publish and read channel messages](https://github.com/litentry/agent-terrier/wiki/local-channels)
 - [Fast and extended test lanes](https://github.com/litentry/agent-terrier/wiki/test-lanes)
 - [Docker isolation qualification](https://github.com/litentry/agent-terrier/wiki/docker-qualification)
 - [Local website configuration](https://github.com/litentry/agent-terrier/wiki/local-website)
@@ -28,4 +29,4 @@ The source of every page lives in `docs/wiki` in the public repository. Edit tho
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/9d83109194487f347c2b77ba998f452d6ed0929d/docs/wiki/Home.md) · revision `9d83109194487f347c2b77ba998f452d6ed0929d`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/wiki/Home.md) · revision `8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c`.

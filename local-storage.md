@@ -51,6 +51,8 @@ The retained wire field `s3_key` is a compatibility name for an object key; thes
 
 ## Memory and channels
 
+The [local channel CLI](https://github.com/litentry/agent-terrier/wiki/local-channels) publishes text and polls messages through the same client as the website, using the protected owner session.
+
 The signed service owns the memory namespace; an unsigned request hint cannot change it. Native memory/inbox commands load the actor's existing `--device-key-file`. Canonical reads may instead use an explicit delegation file, never both. Protocol helpers own the `knowledge:<namespace>` service spelling. Missing keys fail without replacement.
 
 Memory updates compare the expected plaintext hash with a read revision before atomic storage update. Proposals stamp provenance from the signed actor/service and reject an existing object with `409 object_revision_conflict`. Owner inbox listing follows pagination and surfaces unreadable records. Deletion requires the distinct signed `MemoryInboxDelete` operation and is confined to inbox objects; a fetch token cannot delete.
@@ -86,7 +88,7 @@ This explicit lane reuses the existing scenarios; ordinary PR lanes do not invok
 
 The object/worker qualifiers deliberately use a test issuer that can sign an unauthorized capability. That is the positive control for independent chain enforcement after broker compromise; it is not a replacement for broker login. The separate broker qualifier uses actual login and capability minting. Its delegated read uses the owner's session with the enrolled delegate key; automatic container use and browser interaction are different acceptance surfaces.
 
-See the [recorded qualification report](https://github.com/litentry/agent-terrier/blob/9d83109194487f347c2b77ba998f452d6ed0929d/e2e/fixtures/storage-qualification/macos-arm64-2026-11-01.json) for the exact measured run. Fixture setup/build/execution/cleanup is included in each scenario's elapsed time; the report does not pretend to split those internal phases. No production scale, hardware custody or hosted-policy equivalence is claimed.
+See the [recorded qualification report](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/e2e/fixtures/storage-qualification/macos-arm64-2026-11-01.json) for the exact measured run. Fixture setup/build/execution/cleanup is included in each scenario's elapsed time; the report does not pretend to split those internal phases. No production scale, hardware custody or hosted-policy equivalence is claimed.
 
 ## Backend maintenance and licensing
 
@@ -94,4 +96,4 @@ The component uses the pinned `rusqlite` dependency with bundled SQLite. SQLite 
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/9d83109194487f347c2b77ba998f452d6ed0929d/docs/wiki/local-storage.md) · revision `9d83109194487f347c2b77ba998f452d6ed0929d`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c/docs/wiki/local-storage.md) · revision `8d2d0bcc4b73c8a17c7dc0b147be33bf032a4f3c`.
