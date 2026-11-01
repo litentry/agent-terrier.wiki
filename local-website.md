@@ -66,4 +66,4 @@ The explicit website qualifier reuses real local chain/service scenario helpers 
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/docs/wiki/local-website.md) · revision `b4004698d4407dc3614ac2f63df89b58ad7c6cb0`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/40e9f1e2b3a156ea7dedaa187bedb5c012bf05d2/docs/wiki/local-website.md) · revision `40e9f1e2b3a156ea7dedaa187bedb5c012bf05d2`.

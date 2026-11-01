@@ -29,6 +29,12 @@ Review the wiki checkout for unrelated changes. Copy only the reviewed rendered 
 
 Publication is an explicit maintainer operation using existing authorized access. No personal token, private credential or private repository is required by the public source. Automatic wiki scheduling and independent full documentation walkthrough remain release work; the renderer itself performs no network writes.
 
+## Source history and qualification identities
+
+The public source history begins at a reviewed standalone baseline dated 2026-11-01. Start with a fresh public checkout after that refresh. Reapply reviewed unsubmitted source changes without importing old ancestry; never merge an old checkout’s history back into the public repository. See the [baseline build record](https://github.com/litentry/agent-terrier/blob/40e9f1e2b3a156ea7dedaa187bedb5c012bf05d2/docs/qualification/source-baseline-macos-arm64.json).
+
+Regenerate wiki pages from the current reviewed public revision so their source links remain usable. Earlier qualification records keep the revisions, images and model digests actually tested. The baseline record establishes source equality and fresh builds; it does not turn those earlier results into new application runs or certify retained hosted history.
+
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/b4004698d4407dc3614ac2f63df89b58ad7c6cb0/docs/wiki/wiki-publication.md) · revision `b4004698d4407dc3614ac2f63df89b58ad7c6cb0`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/40e9f1e2b3a156ea7dedaa187bedb5c012bf05d2/docs/wiki/wiki-publication.md) · revision `40e9f1e2b3a156ea7dedaa187bedb5c012bf05d2`.
