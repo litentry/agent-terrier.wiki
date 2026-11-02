@@ -136,4 +136,4 @@ The [agent qualifier](https://github.com/litentry/agent-terrier/wiki/local-agent
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/db0364e7e1ae276cc9e85da9fad6c39d567773ea/docs/wiki/local-services.md) · revision `db0364e7e1ae276cc9e85da9fad6c39d567773ea`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/wiki/local-services.md) · revision `ec6f1ccaa2bb792243a8dc15a75836f936b0985b`.

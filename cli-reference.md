@@ -9,7 +9,7 @@ Agent Terrier local development tools
 | Argument | Required | Choices | Description |
 | --- | --- | --- | --- |
 | -h, --help | no |  | show this help message and exit |
-| subcommand | yes | manage, stack, test, models, contracts, chain, services, channel, cred, agent, owner, device | Select a command below. |
+| subcommand | yes | manage, stack, test, models, contracts, chain, services, channel, cred, agent, browser, owner, device | Select a command below. |
 
 ## terrier manage
 
@@ -34,6 +34,7 @@ Agent Terrier local development tools
 | --model-binary | no |  | Installed Ollama executable; requires --model-dir |
 | --website | no |  | Own the prebuilt local web console |
 | --web-port | no |  | First website port; requires --website and otherwise selects a free port |
+| --web-host | no | localhost, 127.0.0.1 | Explicit website origin host; requires --website and stopped services to change an existing origin |
 
 ## terrier test
 
@@ -93,6 +94,7 @@ Agent Terrier local development tools
 | --model-binary | no |  | Installed Ollama executable; requires --model-dir |
 | --website | no |  | Own the prebuilt local web console |
 | --web-port | no |  | First website port; requires --website and otherwise selects a free port |
+| --web-host | no | localhost, 127.0.0.1 | Explicit website origin host; requires --website and stopped services to change an existing origin |
 
 ## terrier channel
 
@@ -164,6 +166,16 @@ Agent Terrier local development tools
 | --json-stdin | no |  |  |
 | --timeout-seconds | no |  |  |
 
+## terrier browser
+
+| Argument | Required | Choices | Description |
+| --- | --- | --- | --- |
+| -h, --help | no |  | show this help message and exit |
+| action | yes | approve |  |
+| --name | yes |  | Existing local owner name |
+| --request-file | yes |  | Public approval request downloaded from the browser |
+| --confirm-device-key-hash | yes |  | Full device fingerprint independently compared with the browser |
+
 ## terrier owner
 
 | Argument | Required | Choices | Description |
@@ -190,4 +202,4 @@ Agent Terrier local development tools
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/db0364e7e1ae276cc9e85da9fad6c39d567773ea/docs/wiki/cli-reference.md) · revision `db0364e7e1ae276cc9e85da9fad6c39d567773ea`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/wiki/cli-reference.md) · revision `ec6f1ccaa2bb792243a8dc15a75836f936b0985b`.

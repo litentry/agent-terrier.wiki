@@ -31,10 +31,10 @@ Publication is an explicit maintainer operation using existing authorized access
 
 ## Source history and qualification identities
 
-The public source history begins at a reviewed standalone baseline dated 2026-11-01. Start with a fresh public checkout after that refresh. Reapply reviewed unsubmitted source changes without importing old ancestry; never merge an old checkout’s history back into the public repository. See the [baseline build record](https://github.com/litentry/agent-terrier/blob/db0364e7e1ae276cc9e85da9fad6c39d567773ea/docs/qualification/source-baseline-macos-arm64.json).
+The public source history begins at a reviewed standalone baseline dated 2026-11-01. Start with a fresh public checkout after that refresh. Reapply reviewed unsubmitted source changes without importing old ancestry; never merge an old checkout’s history back into the public repository. See the [baseline build record](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/qualification/source-baseline-macos-arm64.json).
 
 Regenerate wiki pages from the current reviewed public revision so their source links remain usable. Earlier qualification records keep the revisions, images and model digests actually tested. The baseline record establishes source equality and fresh builds; it does not turn those earlier results into new application runs or certify retained hosted history.
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/db0364e7e1ae276cc9e85da9fad6c39d567773ea/docs/wiki/wiki-publication.md) · revision `db0364e7e1ae276cc9e85da9fad6c39d567773ea`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/wiki/wiki-publication.md) · revision `ec6f1ccaa2bb792243a8dc15a75836f936b0985b`.

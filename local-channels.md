@@ -43,4 +43,4 @@ This command currently supports owner text publish/poll. The [real-model qualifi
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/db0364e7e1ae276cc9e85da9fad6c39d567773ea/docs/wiki/local-channels.md) · revision `db0364e7e1ae276cc9e85da9fad6c39d567773ea`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/wiki/local-channels.md) · revision `ec6f1ccaa2bb792243a8dc15a75836f936b0985b`.

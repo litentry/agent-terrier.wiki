@@ -75,4 +75,4 @@ The native console’s **clear recovered binding** action is separate from a des
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/db0364e7e1ae276cc9e85da9fad6c39d567773ea/docs/wiki/local-manager.md) · revision `db0364e7e1ae276cc9e85da9fad6c39d567773ea`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/wiki/local-manager.md) · revision `ec6f1ccaa2bb792243a8dc15a75836f936b0985b`.
