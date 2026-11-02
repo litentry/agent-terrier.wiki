@@ -22,7 +22,8 @@ Agent Terrier local development tools
 | Argument | Required | Choices | Description |
 | --- | --- | --- | --- |
 | -h, --help | no |  | show this help message and exit |
-| action | yes | start, status, doctor, logs, stop, restart |  |
+| action | yes | start, status, doctor, logs, stop, restart, reset |  |
+| --confirm-state | no |  | Required for reset: exact absolute selected local state directory |
 | --chain-port | no |  | Loopback RPC port; defaults to the saved profile |
 | --bin-dir | no |  |  |
 | --broker-port | no |  |  |
@@ -189,4 +190,4 @@ Agent Terrier local development tools
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3a90d758442227941e53ffe76b6283c4d45321e7/docs/wiki/cli-reference.md) · revision `3a90d758442227941e53ffe76b6283c4d45321e7`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/7ccfc0105320109c19be376829e99c007b70bc6d/docs/wiki/cli-reference.md) · revision `7ccfc0105320109c19be376829e99c007b70bc6d`.

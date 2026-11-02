@@ -75,7 +75,7 @@ Each named owner has `owners/<name>/identity.json`, `passkey.pem` and `device.ke
 
 These are development software keys without hardware or TEE custody. The localhost machine and Anvil administrator are trusted; they can change development balances or chain state. Registration is first-come for a fresh random local operator identity and does not establish ownership of an external account or email address.
 
-Preserve the original state directory to retain identities. If either key is lost, restore that original file from a private backup; do not substitute another owner's key. There is no automatic reset or key recovery command. Existing contracts provide recovery primitives, but the full public recovery workflow is still pending. Do not move development keys or chain state into a production deployment.
+Preserve the original state directory to retain identities. If either key is lost, restore that original file from a private backup; do not substitute another owner's key. There is no automatic key recovery. The explicitly destructive [stack reset](https://github.com/litentry/agent-terrier/wiki/local-manager#explicit-development-reset) deletes the whole development installation and requires new identities. Existing contracts provide recovery primitives, but the full public recovery workflow is still pending. Do not move development keys or chain state into a production deployment.
 
 Earlier development owners used a deterministic passkey-only registry slot instead of a real K10 binding. They cannot satisfy mandatory request proofs. Registration does not silently replace that slot or its authority. Preserve the old state and register a fresh named local owner for the new flow, or use a separate fresh state directory as below. Automatic migration of those early development identities is not implemented.
 
@@ -108,4 +108,4 @@ Broker signing-key files use the same protected-file reader as development actor
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3a90d758442227941e53ffe76b6283c4d45321e7/docs/wiki/local-owner.md) · revision `3a90d758442227941e53ffe76b6283c4d45321e7`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/7ccfc0105320109c19be376829e99c007b70bc6d/docs/wiki/local-owner.md) · revision `7ccfc0105320109c19be376829e99c007b70bc6d`.

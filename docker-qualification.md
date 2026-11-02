@@ -73,6 +73,8 @@ This is a development safeguard, **not a hard filesystem quota or hostile-agent 
 
 The managed qualification has an authorized chat below a small allowance, writes beyond that allowance, waits for the affected container to stop and proves another actor remains running. It refuses restart with the saved oversized data, then increases the allowance and verifies those bytes survived. An impossibly large free-space reserve exercises low-disk refusal without filling the machine; refused starts make no model call. Unit checks pin the exact allowance/free-space boundaries and reject malformed measurements instead of treating them as zero usage.
 
+The fixture also qualifies explicit whole-namespace reset: two owned actors are removed, a second running namespace and its saved bytes survive, and the shared image remains available. A repeated reset reports no remaining actors. Component tests reject mismatched ownership before issuing any removal operation.
+
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3a90d758442227941e53ffe76b6283c4d45321e7/docs/wiki/docker-qualification.md) · revision `3a90d758442227941e53ffe76b6283c4d45321e7`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/7ccfc0105320109c19be376829e99c007b70bc6d/docs/wiki/docker-qualification.md) · revision `7ccfc0105320109c19be376829e99c007b70bc6d`.
