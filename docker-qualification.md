@@ -75,4 +75,4 @@ The managed qualification has an authorized chat below a small allowance, writes
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/40e9f1e2b3a156ea7dedaa187bedb5c012bf05d2/docs/wiki/docker-qualification.md) · revision `40e9f1e2b3a156ea7dedaa187bedb5c012bf05d2`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/3a90d758442227941e53ffe76b6283c4d45321e7/docs/wiki/docker-qualification.md) · revision `3a90d758442227941e53ffe76b6283c4d45321e7`.
