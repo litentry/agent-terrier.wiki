@@ -1,4 +1,4 @@
-The public runtime composition and image are available for component development. They reuse the shared agent loop, authenticated bridge, grant guards and session persistence. The image starts and supervises the daemon and agent from explicit configuration. The Docker lifecycle connects it to selected local services. It is not yet the complete localhost deployment: authorized persistent application memory, browser acceptance and an independent clean install remain open in [epic #1](https://github.com/litentry/agent-terrier/issues/1).
+The public runtime composition and image are available for component development. They reuse the shared agent loop, authenticated bridge, grant guards and session persistence. The image starts and supervises the daemon and agent from explicit configuration. The Docker lifecycle connects it to selected local services. It is not yet the complete localhost deployment: browser acceptance and an independent clean install remain open; [persistent knowledge retrieval](https://github.com/litentry/agent-terrier/wiki/local-knowledge) has separate offline application evidence in [epic #1](https://github.com/litentry/agent-terrier/issues/1).
 
 ## Build and test
 
@@ -39,7 +39,7 @@ Controller EOF, termination signals and either child's exit stop both children, 
 
 ## Agent-loop configuration
 
-`packages/agent-terrier-runtime/start.mjs` requires `--state-dir`, `--work-dir`, `--port` and `--daemon-url`. It listens only on loopback. State and work paths must be canonical, private, owned directories without linked ancestors. Startup refuses incomplete configuration before opening the listener. The [sessions plugin](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/packages/agentkeys-dsh/README.md) owns home-directory resolution; the bridge reuses it for session transfer and management.
+`packages/agent-terrier-runtime/start.mjs` requires `--state-dir`, `--work-dir`, `--port` and `--daemon-url`. It listens only on loopback. State and work paths must be canonical, private, owned directories without linked ancestors. Startup refuses incomplete configuration before opening the listener. The [sessions plugin](https://github.com/litentry/agent-terrier/blob/385b1c55acac306470c21415f636cb984a5678eb/packages/agentkeys-dsh/README.md) owns home-directory resolution; the bridge reuses it for session transfer and management.
 
 | Environment | Purpose |
 |---|---|
@@ -85,4 +85,4 @@ Recorded component evidence on macOS arm64: 123 shared plugin tests and six runt
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/wiki/local-agent-image.md) · revision `ec6f1ccaa2bb792243a8dc15a75836f936b0985b`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/385b1c55acac306470c21415f636cb984a5678eb/docs/wiki/local-agent-image.md) · revision `385b1c55acac306470c21415f636cb984a5678eb`.

@@ -12,12 +12,13 @@ Use fresh development identities only. The development software signer is not pr
 
 ## Develop and verify
 
-- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/arch.md)
+- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/385b1c55acac306470c21415f636cb984a5678eb/docs/arch.md)
 - [Adapter contracts and compatibility](https://github.com/litentry/agent-terrier/wiki/adapter-contracts)
 - [Generated CLI reference](https://github.com/litentry/agent-terrier/wiki/cli-reference)
-- [Contributor guide](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/CONTRIBUTING.md)
+- [Contributor guide](https://github.com/litentry/agent-terrier/blob/385b1c55acac306470c21415f636cb984a5678eb/CONTRIBUTING.md)
 - [Local storage and authorization checks](https://github.com/litentry/agent-terrier/wiki/local-storage)
 - [Publish and read channel messages](https://github.com/litentry/agent-terrier/wiki/local-channels)
+- [Plant and retrieve persistent knowledge](https://github.com/litentry/agent-terrier/wiki/local-knowledge)
 - [Fast and extended test lanes](https://github.com/litentry/agent-terrier/wiki/test-lanes)
 - [Docker isolation qualification](https://github.com/litentry/agent-terrier/wiki/docker-qualification)
 - [Local website configuration](https://github.com/litentry/agent-terrier/wiki/local-website)
@@ -26,8 +27,8 @@ Use fresh development identities only. The development software signer is not pr
 - [Licenses and exceptions](https://github.com/litentry/agent-terrier/wiki/licensing)
 - [Wiki source and publication](https://github.com/litentry/agent-terrier/wiki/wiki-publication)
 
-The source of every page lives in `docs/wiki` in the public repository. Edit those files through a reviewed pull request. Published pages link to the exact source revision; browser enrollment, authorized application memory, auxiliary browser services and independent clean-install acceptance remain open in [the release epic](https://github.com/litentry/agent-terrier/issues/1).
+The source of every page lives in `docs/wiki` in the public repository. Edit those files through a reviewed pull request. Published pages link to the exact source revision; complete browser workflows, auxiliary browser services and independent clean-install acceptance remain open in [the release epic](https://github.com/litentry/agent-terrier/issues/1).
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/wiki/Home.md) · revision `ec6f1ccaa2bb792243a8dc15a75836f936b0985b`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/385b1c55acac306470c21415f636cb984a5678eb/docs/wiki/Home.md) · revision `385b1c55acac306470c21415f636cb984a5678eb`.

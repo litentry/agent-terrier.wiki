@@ -77,4 +77,4 @@ The fixture also qualifies explicit whole-namespace reset: two owned actors are 
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/ec6f1ccaa2bb792243a8dc15a75836f936b0985b/docs/wiki/docker-qualification.md) · revision `ec6f1ccaa2bb792243a8dc15a75836f936b0985b`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/385b1c55acac306470c21415f636cb984a5678eb/docs/wiki/docker-qualification.md) · revision `385b1c55acac306470c21415f636cb984a5678eb`.
