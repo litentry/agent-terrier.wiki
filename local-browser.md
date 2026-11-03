@@ -1,4 +1,4 @@
-**Scope:** the local website prepares a public browser request for approval by an existing development owner through the CLI. It needs no email account. The browser-to-CLI approval and sign-in flow has been exercised with a temporary virtual authenticator against fresh local contracts. Physical authenticator support and complete browser workflow parity remain pending.
+**Scope:** the local website prepares a public browser request for approval by an existing development owner through the CLI. It needs no email account. The browser-to-CLI approval and sign-in flow has been exercised with a temporary virtual authenticator against fresh local contracts. The [qualification record](https://github.com/litentry/agent-terrier/wiki/qualification) also covers agent creation, chat, persistent notes, browser-created credentials read through the owner CLI and interrupted creation recovery. Physical authenticators and unlisted workflows remain unqualified.
 
 ## Approval
 
@@ -56,4 +56,4 @@ The ordinary fast lane runs pure proof/payload, file-safety and DOM component te
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/385b1c55acac306470c21415f636cb984a5678eb/docs/wiki/local-browser.md) · revision `385b1c55acac306470c21415f636cb984a5678eb`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/docs/wiki/local-browser.md) · revision `3b5e13ab42d2b2fc6bbc146d2221e87127210536`.
