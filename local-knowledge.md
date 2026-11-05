@@ -26,9 +26,9 @@ The daemon fetches canonical entries, asks the configured model relay for embedd
 
 ## Development bounds
 
-The shared [action contract](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/crates/agentkeys-protocol/src/sandbox_actions.rs) owns the limits: 128 entries, 1 MiB canonical source, 8 KiB per serialized stored entry, a 4 KiB query and at most three matches. The CLI also uses the document client's existing namespace/key validation. Oversized or malformed documents, duplicate keys, unavailable models, invalid vectors and dimension mismatches fail explicitly. An empty authorized namespace returns an empty result without inference.
+The shared [action contract](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/crates/agentkeys-protocol/src/sandbox_actions.rs) owns the limits: 128 entries, 1 MiB canonical source, 8 KiB per serialized stored entry, a 4 KiB query and at most three matches. The CLI also uses the document client's existing namespace/key validation. Oversized or malformed documents, duplicate keys, unavailable models, invalid vectors and dimension mismatches fail explicitly. An empty authorized namespace returns an empty result without inference.
 
-The embedding model and dimension come from the same [local model recipe](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/presets/local-models.json) as the probe and runtime. Vectors live only for the request. This bounded, per-request approach favors a small development installation; it is not a claim of large-corpus indexing performance. Optional OpenViking integration remains a separate, unqualified integration.
+The embedding model and dimension come from the same [local model recipe](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/presets/local-models.json) as the probe and runtime. Vectors live only for the request. This bounded, per-request approach favors a small development installation; it is not a claim of large-corpus indexing performance. Optional OpenViking integration remains a separate, unqualified integration.
 
 ## Qualification
 
@@ -36,8 +36,8 @@ The fast daemon tests cover semantic ranking, bounded parsing, denied first read
 
 The explicit [managed application qualifier](https://github.com/litentry/agent-terrier/wiki/local-models#managed-application-qualification) plants synthetic documents through this CLI, checks owner isolation, uses the real local model to retrieve a relevant document, removes and restores the exact chain grant, and repeats retrieval in a fresh conversation after runtime recreation. It also verifies retrieval leaves canonical data unchanged. The real-chain protected data qualifier checks rejected sessions cannot modify memory or its category index. These expensive checks stay outside the ordinary source lane.
 
-The [recorded offline application run](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/e2e/fixtures/model-qualification/macos-arm64-knowledge-2026-11-03.json) passed in 129.410 seconds on the declared macOS arm64 configuration. Complete browser and clean-install acceptance remain separate.
+The [recorded offline application run](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/e2e/fixtures/model-qualification/macos-arm64-knowledge-2026-11-03.json) passed in 129.410 seconds on the declared macOS arm64 configuration. Complete browser and clean-install acceptance remain separate.
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/docs/wiki/local-knowledge.md) · revision `3b5e13ab42d2b2fc6bbc146d2221e87127210536`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/local-knowledge.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.

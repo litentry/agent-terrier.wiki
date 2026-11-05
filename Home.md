@@ -16,11 +16,12 @@ Use fresh development identities only. The development software signer is not pr
 
 - [Qualification and limits](https://github.com/litentry/agent-terrier/wiki/qualification): exact source/image identities, measured results and unsupported capabilities.
 
-- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/docs/arch.md)
+- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/arch.md)
 - [Adapter contracts and compatibility](https://github.com/litentry/agent-terrier/wiki/adapter-contracts)
 - [Generated CLI reference](https://github.com/litentry/agent-terrier/wiki/cli-reference)
-- [Contributor guide](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/CONTRIBUTING.md)
+- [Contributor guide](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/CONTRIBUTING.md)
 - [Local storage and authorization checks](https://github.com/litentry/agent-terrier/wiki/local-storage)
+- [Store, anchor and decode audit records](https://github.com/litentry/agent-terrier/wiki/local-audit)
 - [Publish and read channel messages](https://github.com/litentry/agent-terrier/wiki/local-channels)
 - [Plant and retrieve persistent knowledge](https://github.com/litentry/agent-terrier/wiki/local-knowledge)
 - [Fast and extended test lanes](https://github.com/litentry/agent-terrier/wiki/test-lanes)
@@ -35,4 +36,4 @@ The source of every page lives in `docs/wiki` in the public repository. Edit tho
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/docs/wiki/Home.md) · revision `3b5e13ab42d2b2fc6bbc146d2221e87127210536`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/Home.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.

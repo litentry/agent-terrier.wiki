@@ -88,7 +88,7 @@ This explicit lane reuses the existing scenarios; ordinary PR lanes do not invok
 
 The object/worker qualifiers deliberately use a test issuer that can sign an unauthorized capability. That is the positive control for independent chain enforcement after broker compromise; it is not a replacement for broker login. The separate broker qualifier uses actual login and capability minting. Its delegated read uses the owner's session with the enrolled delegate key; automatic container use and browser interaction are different acceptance surfaces.
 
-See the [recorded qualification report](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/e2e/fixtures/storage-qualification/macos-arm64-2026-11-01.json) for the exact measured run. Fixture setup/build/execution/cleanup is included in each scenario's elapsed time; the report does not pretend to split those internal phases. No production scale, hardware custody or hosted-policy equivalence is claimed.
+See the [recorded qualification report](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/e2e/fixtures/storage-qualification/macos-arm64-2026-11-01.json) for the exact measured run. Fixture setup/build/execution/cleanup is included in each scenario's elapsed time; the report does not pretend to split those internal phases. No production scale, hardware custody or hosted-policy equivalence is claimed.
 
 ## Backend maintenance and licensing
 
@@ -96,4 +96,4 @@ The component uses the pinned `rusqlite` dependency with bundled SQLite. SQLite 
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/docs/wiki/local-storage.md) · revision `3b5e13ab42d2b2fc6bbc146d2221e87127210536`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/local-storage.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.

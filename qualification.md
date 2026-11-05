@@ -1,10 +1,10 @@
-**Status: local development acceptance passed for the recorded configuration.** The [machine-readable manifest](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/docs/qualification/localhost-macos-arm64-2026-11-03.json) records the independent public build, exact image, offline application check, browser checks and measurements. The release remains open while [hosted-history review](https://github.com/litentry/agent-terrier/issues/2) awaits confirmation. A current-source privacy review does not certify retained historical content.
+**Status: local development acceptance passed for the recorded configuration.** The [machine-readable manifest](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/qualification/localhost-macos-arm64-2026-11-03.json) records the independent public build, exact image, offline application check, browser checks and measurements. The release remains open while [hosted-history review](https://github.com/litentry/agent-terrier/issues/2) awaits confirmation. A current-source privacy review does not certify retained historical content.
 
 ## Tested configuration
 
 The final application source is `c274e54f670750a757fc05c37a15061b5ba6d476`. It was fetched into an independent anonymous public checkout and built without private source inputs. The recorded Linux arm64 runtime image is `sha256:71412c2f934a337b3ec9c3476948d81a3fb9d6f58048a8e8bc960acefce2b23c`. It was built locally using the public Dockerfile; no prebuilt registry image is promised.
 
-The manifest pins Cargo/npm/contract inputs, Rust 1.96.0, Solidity 0.8.20, contract set 0.5.1 and the [model recipe](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/presets/local-models.json): Ollama 0.34.4, Qwen3 1.7B chat and Nomic embedding v1.5. Use the [quickstart](https://github.com/litentry/agent-terrier/wiki/quickstart) and [image instructions](https://github.com/litentry/agent-terrier/wiki/local-agent-image) to build this source. Record the image ID produced by your build; locked inputs do not imply bit-identical image output across builders.
+The manifest pins Cargo/npm/contract inputs, Rust 1.96.0, Solidity 0.8.20, contract set 0.5.1 and the [model recipe](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/presets/local-models.json): Ollama 0.34.4, Qwen3 1.7B chat and Nomic embedding v1.5. Use the [quickstart](https://github.com/litentry/agent-terrier/wiki/quickstart) and [image instructions](https://github.com/litentry/agent-terrier/wiki/local-agent-image) to build this source. Record the image ID produced by your build; locked inputs do not imply bit-identical image output across builders.
 
 | Environment | Evidence | Boundary |
 | --- | --- | --- |
@@ -50,7 +50,7 @@ The final console static output (15 files), display output (15 files) and WASM p
 - Local software signing trusts the host administrator and provides no production wallet custody or TEE guarantee. Use fresh development identities only.
 - Browser acceptance uses a virtual authenticator. Physical PRF-capable devices, display enrollment and unlisted browser workflows require separate checks.
 - Owner-encrypted v3 credentials are readable through the owner CLI; delegated decryption of that format is unavailable. The development CLI's worker-encrypted path has separate delegated-read tests.
-- Optional audit archive, speech and OpenViking engine integrations are unavailable or unqualified. Canonical persistent knowledge works without OpenViking. Individual capability-ID revocation is unavailable; chain scope/device revocation and expiry remain enforced.
+- The November 3 evidence below predates the durable audit archive; its CLI qualification is documented in [local audit](https://github.com/litentry/agent-terrier/wiki/local-audit). Speech and OpenViking engine integrations remain unavailable or unqualified. Canonical persistent knowledge works without OpenViking. Individual capability-ID revocation is unavailable; chain scope/device revocation and expiry remain enforced.
 - Browser pending transactions are in memory. Keep the tab open until completion; reload or sign-out loses the recovery record.
 - Disk controls detect low space and excess usage; they are not hard per-agent filesystem quotas.
 - Same-version restart, retained data and bounded port-manifest migration have evidence. Arbitrary old-state upgrades, production data migration and bit-identical builds are not promised.
@@ -60,4 +60,4 @@ Historical reports keep their original results, including failures and unqualifi
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/3b5e13ab42d2b2fc6bbc146d2221e87127210536/docs/wiki/qualification.md) · revision `3b5e13ab42d2b2fc6bbc146d2221e87127210536`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/qualification.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.
