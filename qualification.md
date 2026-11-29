@@ -1,10 +1,10 @@
-**Status: local development acceptance passed for the recorded configuration.** The [machine-readable manifest](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/qualification/localhost-macos-arm64-2026-11-03.json) records the independent public build, exact image, offline application check, browser checks and measurements. The release remains open while [hosted-history review](https://github.com/litentry/agent-terrier/issues/2) awaits confirmation. A current-source privacy review does not certify retained historical content.
+**The first local development release is available.** [Agent Terrier v0.1.0](https://github.com/litentry/agent-terrier/releases/tag/v0.1.0) provides the source, a Linux ARM64 Docker runtime archive, an exact release manifest and SHA-256 checksums. The [November 3 baseline manifest](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/qualification/localhost-macos-arm64-2026-11-03.json) records the independent public build, offline application check, browser checks and measurements. The [release qualification issue](https://github.com/litentry/agent-terrier/issues/11) records the later protected audit qualification. The maintainers waived [hosted-history cleanup](https://github.com/litentry/agent-terrier/issues/2) as a release requirement. Cleanup remains unconfirmed.
 
 ## Tested configuration
 
 The final application source is `c274e54f670750a757fc05c37a15061b5ba6d476`. It was fetched into an independent anonymous public checkout and built without private source inputs. The recorded Linux arm64 runtime image is `sha256:71412c2f934a337b3ec9c3476948d81a3fb9d6f58048a8e8bc960acefce2b23c`. It was built locally using the public Dockerfile; no prebuilt registry image is promised.
 
-The manifest pins Cargo/npm/contract inputs, Rust 1.96.0, Solidity 0.8.20, contract set 0.5.1 and the [model recipe](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/presets/local-models.json): Ollama 0.34.4, Qwen3 1.7B chat and Nomic embedding v1.5. Use the [quickstart](https://github.com/litentry/agent-terrier/wiki/quickstart) and [image instructions](https://github.com/litentry/agent-terrier/wiki/local-agent-image) to build this source. Record the image ID produced by your build; locked inputs do not imply bit-identical image output across builders.
+The manifest pins Cargo/npm/contract inputs, Rust 1.96.0, Solidity 0.8.20, contract set 0.5.1 and the [model recipe](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/presets/local-models.json): Ollama 0.34.4, Qwen3 1.7B chat and Nomic embedding v1.5. Use the [quickstart](https://github.com/litentry/agent-terrier/wiki/quickstart) and [image instructions](https://github.com/litentry/agent-terrier/wiki/local-agent-image) to build this source. Record the image ID produced by your build; locked inputs do not imply bit-identical image output across builders.
 
 | Environment | Evidence | Boundary |
 | --- | --- | --- |
@@ -54,10 +54,10 @@ The final console static output (15 files), display output (15 files) and WASM p
 - Browser pending transactions are in memory. Keep the tab open until completion; reload or sign-out loses the recovery record.
 - Disk controls detect low space and excess usage; they are not hard per-agent filesystem quotas.
 - Same-version restart, retained data and bounded port-manifest migration have evidence. Arbitrary old-state upgrades, production data migration and bit-identical builds are not promised.
-- The source/image combination is recorded, but a general binary registry release and retained hosted-history clearance have not been completed.
+- The release distributes the qualified runtime as a Docker archive. The setup still builds host binaries and the browser console from the pinned source.
 
 Historical reports keep their original results, including failures and unqualified paths. New evidence supersedes their scope only where this page explicitly records another check.
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/qualification.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/wiki/qualification.md) · revision `883a09ee4a93a4420c28f1dba75077c7046500de`.

@@ -1,4 +1,4 @@
-Agent Terrier is a local development platform with on-chain authority, protected development signing, scoped storage and Docker-managed agents. These guides are authored from the public implementation. Start with the quickstart and consult the qualification record for the tested development configuration and remaining release gate.
+Agent Terrier is a local development platform with on-chain authority, protected development signing, scoped storage and Docker-managed agents. The [v0.1.0 release](https://github.com/litentry/agent-terrier/releases/tag/v0.1.0) provides the source and Linux ARM64 runtime archive. Start with the quickstart and consult the qualification record for the tested development configuration.
 
 ## Start here
 
@@ -16,10 +16,10 @@ Use fresh development identities only. The development software signer is not pr
 
 - [Qualification and limits](https://github.com/litentry/agent-terrier/wiki/qualification): exact source/image identities, measured results and unsupported capabilities.
 
-- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/arch.md)
+- [Architecture and canonical owners](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/arch.md)
 - [Adapter contracts and compatibility](https://github.com/litentry/agent-terrier/wiki/adapter-contracts)
 - [Generated CLI reference](https://github.com/litentry/agent-terrier/wiki/cli-reference)
-- [Contributor guide](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/CONTRIBUTING.md)
+- [Contributor guide](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/CONTRIBUTING.md)
 - [Local storage and authorization checks](https://github.com/litentry/agent-terrier/wiki/local-storage)
 - [Store, anchor and decode audit records](https://github.com/litentry/agent-terrier/wiki/local-audit)
 - [Publish and read channel messages](https://github.com/litentry/agent-terrier/wiki/local-channels)
@@ -32,8 +32,8 @@ Use fresh development identities only. The development software signer is not pr
 - [Licenses and exceptions](https://github.com/litentry/agent-terrier/wiki/licensing)
 - [Wiki source and publication](https://github.com/litentry/agent-terrier/wiki/wiki-publication)
 
-The source of every page lives in `docs/wiki` in the public repository. Edit those files through a reviewed pull request. Published pages link to the exact source revision; the [qualification record](https://github.com/litentry/agent-terrier/wiki/qualification) separates completed localhost acceptance from unsupported capabilities and the remaining release gate.
+The source of every page lives in `docs/wiki` in the public repository. Edit those files through a reviewed pull request. Published pages link to the exact source revision. The [qualification record](https://github.com/litentry/agent-terrier/wiki/qualification) describes the tested configuration and its limits.
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/Home.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/wiki/Home.md) · revision `883a09ee4a93a4420c28f1dba75077c7046500de`.

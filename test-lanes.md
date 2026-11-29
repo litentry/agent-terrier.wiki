@@ -129,7 +129,7 @@ Four fixed mutations disable the operation, data-class, chain-scope or actor-pro
 
 Source and build copies are removed after both success and failure; private logs remain in the reported diagnostics directory. The structured report records the exact source revision, content-manifest digest, guard outcomes, build/execution and cleanup timings. Dependencies stay in the ordinary download cache, while compiled mutation artifacts are never shared with product builds. This intentionally incurs a cold build and remains outside ordinary PR checks. The weekly local agent run below requests this check; its first scheduled execution remains unverified.
 
-The [reviewed macOS arm64 report](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/qualification/security-guards-macos-arm64.json) records all four detected mutations against `8aac8193cc6de6ac34d434a124b5a605ae6c4211`: 68.587 seconds total, including 5.001 seconds source setup/privacy, 60.229 seconds compilation, 2.937 seconds test execution and 0.394 seconds cleanup. It used a new build directory with already-downloaded dependencies. Eight baseline checks and four mutated positive controls passed; all four exact negative assertions caught their disabled guard. This is bounded mutation evidence, not complete security or release certification.
+The [reviewed macOS arm64 report](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/qualification/security-guards-macos-arm64.json) records all four detected mutations against `8aac8193cc6de6ac34d434a124b5a605ae6c4211`: 68.587 seconds total, including 5.001 seconds source setup/privacy, 60.229 seconds compilation, 2.937 seconds test execution and 0.394 seconds cleanup. It used a new build directory with already-downloaded dependencies. Eight baseline checks and four mutated positive controls passed; all four exact negative assertions caught their disabled guard. This is bounded mutation evidence, not complete security or release certification.
 
 ## Weekly local agent run
 
@@ -139,4 +139,4 @@ The scheduled agent may reproduce a new failure, implement a scoped correction, 
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/test-lanes.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/wiki/test-lanes.md) · revision `883a09ee4a93a4420c28f1dba75077c7046500de`.

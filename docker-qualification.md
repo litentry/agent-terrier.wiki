@@ -1,4 +1,4 @@
-These explicit qualifications exercise the real Docker adapter from a CLI. The small HTTP fixture checks lifecycle ownership and isolation. The managed-agent scenario also checks the actual daemon/agent image, service transport and saved conversations. Real models, application onboarding and contract-driven revocation are separate release gates.
+These explicit qualifications exercise the real Docker adapter from a CLI. The small HTTP fixture checks lifecycle ownership and isolation. The managed-agent scenario also checks the actual daemon/agent image, service transport and saved conversations. The [release qualification record](https://github.com/litentry/agent-terrier/wiki/qualification) covers the separate real-model, onboarding and contract-revocation checks.
 
 ## Prerequisites
 
@@ -77,4 +77,4 @@ The fixture also qualifies explicit whole-namespace reset: two owned actors are 
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/docker-qualification.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/wiki/docker-qualification.md) · revision `883a09ee4a93a4420c28f1dba75077c7046500de`.

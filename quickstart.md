@@ -11,7 +11,7 @@ For a fast backend start, follow [local services](https://github.com/litentry/ag
 
 ## Prepare the public checkout
 
-Use the Rust version in [rust-toolchain.toml](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/rust-toolchain.toml), Python 3, Node 24 or later, npm, jq, Foundry (`forge` and `anvil`), Docker with a local Unix socket, and `wasm-pack` with Rust's `wasm32-unknown-unknown` target. Install the model runner version declared in [the model recipe](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/presets/local-models.json). The recorded real-model configuration is macOS arm64 with an Apple M3 Pro and 18 GiB RAM; this is measured hardware, not a minimum requirement. Builds, model files and Docker layers need additional disk space.
+Use the Rust version in [rust-toolchain.toml](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/rust-toolchain.toml), Python 3, Node 24 or later, npm, jq, Foundry (`forge` and `anvil`), Docker with a local Unix socket, and `wasm-pack` with Rust's `wasm32-unknown-unknown` target. Install the model runner version declared in [the model recipe](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/presets/local-models.json). The recorded real-model configuration is macOS arm64 with an Apple M3 Pro and 18 GiB RAM; this is measured hardware, not a minimum requirement. Builds, model files and Docker layers need additional disk space.
 
 Local, from a fresh public repository checkout:
 
@@ -109,8 +109,8 @@ Local, from the same checkout and state directory:
 
 Stop/start preserves contracts, owner identities, saved documents, audit envelopes and agent state. Archive revokes an agent and retains its application data. [Explicit development reset](https://github.com/litentry/agent-terrier/wiki/local-manager#explicit-development-reset) requires the exact selected state path and erases that installation's identities, data and owned runtime resources. There is no automatic reset or migration on a version mismatch.
 
-Use [the terminal manager](https://github.com/litentry/agent-terrier/wiki/local-manager) for the same lifecycle commands, [test lanes](https://github.com/litentry/agent-terrier/wiki/test-lanes) for CLI-only iteration and scheduled checks, and [the contributor guide](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/CONTRIBUTING.md) for changes. Missing binaries, unavailable Docker, a busy model port, missing models or unsafe state permissions fail explicitly; the linked service/model guides explain recovery. Logs can contain private development data and should be reviewed before sharing.
+Use [the terminal manager](https://github.com/litentry/agent-terrier/wiki/local-manager) for the same lifecycle commands, [test lanes](https://github.com/litentry/agent-terrier/wiki/test-lanes) for CLI-only iteration and scheduled checks, and [the contributor guide](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/CONTRIBUTING.md) for changes. Missing binaries, unavailable Docker, a busy model port, missing models or unsafe state permissions fail explicitly; the linked service/model guides explain recovery. Logs can contain private development data and should be reviewed before sharing.
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/quickstart.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/wiki/quickstart.md) · revision `883a09ee4a93a4420c28f1dba75077c7046500de`.

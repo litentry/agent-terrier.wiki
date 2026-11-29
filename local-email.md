@@ -32,4 +32,4 @@ The HTTP flow reads a real outbox message, completes verification and polling, t
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/local-email.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/wiki/local-email.md) · revision `883a09ee4a93a4420c28f1dba75077c7046500de`.

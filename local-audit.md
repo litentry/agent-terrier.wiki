@@ -39,7 +39,7 @@ An owner-only journal records the unsigned operation identity before submission.
 
 ## Append an application envelope
 
-Use `append --op-kind … --body-stdin` for an explicit typed application record. The numeric kind and body schema are owned by [`AuditOpKind`](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/crates/agentkeys-web-core/src/audit/op_kind.rs) and [typed bodies](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/crates/agentkeys-web-core/src/audit/bodies.rs). Unknown kinds and mismatched bodies fail. The bounded JSON body comes from stdin; owner identity, timestamp and success result are supplied by the native CLI. Its receipt says `stored: true` and `anchored: false`. Anchor separately when needed. A submitted claim is not independent proof of its contents or an authorization grant.
+Use `append --op-kind … --body-stdin` for an explicit typed application record. The numeric kind and body schema are owned by [`AuditOpKind`](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/crates/agentkeys-web-core/src/audit/op_kind.rs) and [typed bodies](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/crates/agentkeys-web-core/src/audit/bodies.rs). Unknown kinds and mismatched bodies fail. The bounded JSON body comes from stdin; owner identity, timestamp and success result are supplied by the native CLI. Its receipt says `stored: true` and `anchored: false`. Anchor separately when needed. A submitted claim is not independent proof of its contents or an authorization grant.
 
 ## Protection, persistence and limits
 
@@ -62,4 +62,4 @@ The explicit qualifier uses a fresh local chain and actual owner sessions. It ch
 
 ---
 
-[Canonical source](https://github.com/litentry/agent-terrier/blob/440a33e36165407775ab0fe527dc758f1aca7cd9/docs/wiki/local-audit.md) · revision `440a33e36165407775ab0fe527dc758f1aca7cd9`.
+[Canonical source](https://github.com/litentry/agent-terrier/blob/883a09ee4a93a4420c28f1dba75077c7046500de/docs/wiki/local-audit.md) · revision `883a09ee4a93a4420c28f1dba75077c7046500de`.
